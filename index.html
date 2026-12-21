@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Try Mama Canteen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cript.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>TRY MAMA CANTEEN</h1>
+    <h3>Good Food, Good Mood!</h3>
+    <p>Fresh Taste | Affordable Price | Happy Students</p>
+</header>
+
+<section class="welcome">
+    <h2>Welcome to Try Mama Canteen</h2>
+
+    <p>
+        Try Mama Canteen is a friendly campus food destination
+        specially designed for students and college staff.
+        We serve fresh, tasty and affordable food in a
+        comfortable environment.
+    </p>
+
+    <p>
+        From delicious Veg Fried Rice and Chicken Biryani
+        to Masala Dosa, Sandwiches and Fresh Juice,
+        we have something for everyone.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+    <ul>
+        <li>Fresh and tasty food</li>
+        <li>Affordable prices for students</li>
+        <li>Easy food ordering</li>
+        <li>Simple and quick billing</li>
+    </ul>
+</section>
+
+<section>
+    <h2>1. JavaScript Variables and Scope</h2>
+    <button onclick="showVariables()">Show Variables</button>
+    <p id="variableResult"></p>
+</section>
+
+<section>
+    <h2>2. JavaScript Functions</h2>
+    <button onclick="showFunction()">Call Function</button>
+    <p id="functionResult"></p>
+</section>
+
+<section>
+    <h2>3. JavaScript Events</h2>
+
+    <button id="eventButton">Click Me</button>
+    <p id="eventResult">Try clicking the button.</p>
+
+    <input type="text" id="nameInput"
+           placeholder="Type something here">
+    <p id="inputResult"></p>
+
+    <form id="myForm">
+        <input type="text" id="studentName"
+               placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="formResult"></p>
+</section>
+
+<section>
+    <h2>4. JavaScript Event Triggers</h2>
+    <button onclick="triggerEvents()">Trigger Event</button>
+    <button onclick="removeEvent()">Remove Event</button>
+    <p id="triggerResult">Event demonstration area.</p>
+</section>
+
+<section>
+    <h2>5. JavaScript Popup Boxes</h2>
+    <button onclick="showAlert()">Alert</button>
+    <button onclick="showConfirm()">Confirm</button>
+    <button onclick="showPrompt()">Prompt</button>
+</section>
+
+<section>
+    <h2>6. Our Food Menu</h2>
+
+    <div class="food-container">
+
+        <div class="food">
+            <h3>Veg Fried Rice</h3>
+            <p>₹80</p>
+            <button onclick="addFood('Veg Fried Rice',80)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Chicken Biryani</h3>
+            <p>₹150</p>
+            <button onclick="addFood('Chicken Biryani',150)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Masala Dosa</h3>
+            <p>₹60</p>
+            <button onclick="addFood('Masala Dosa',60)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Sandwich</h3>
+            <p>₹50</p>
+            <button onclick="addFood('Sandwich',50)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Fresh Juice</h3>
+            <p>₹40</p>
+            <button onclick="addFood('Fresh Juice',40)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>7. Shopping Cart</h2>
+
+    <ul id="cartList"></ul>
+
+    <div class="bill">
+        <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+        <p>Discount (10%): ₹<span id="discount">0.00</span></p>
+        <p>GST (5%): ₹<span id="gst">0.00</span></p>
+
+        <h3>Final Total: ₹<span id="finalTotal">0.00</span></h3>
+    </div>
+
+    <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<footer>
+    <p>TRY MAMA CANTEEN | Campus Food Ordering System</p>
+    <p>Thank You! Visit Again.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #F5F1E8;
+    color: #344536;
+}
+
+/* Main Header */
+header {
+    background-color: #344B3A;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 5px;
+    letter-spacing: 3px;
+}
+
+header h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 10px;
+}
+
+header p {
+    color: #E5E8D8;
+}
+
+/* Welcome Section */
+section {
+    background-color: white;
+    width: 85%;
+    margin: 22px auto;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #E1DED3;
+    box-shadow: 0 2px 6px #00000010;
+}
+
+.welcome {
+    background-color: #E8EBDD;
+    padding: 30px;
+    line-height: 1.7;
+}
+
+h2 {
+    color: #344B3A;
+    border-bottom: 2px solid #C5CEB9;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #536B52;
+}
+
+/* Buttons */
+button {
+    background-color: #607D68;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #344B3A;
+}
+
+/* Input */
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #B8C3B3;
+    border-radius: 5px;
+}
+
+/* Food Menu */
+.food-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.food {
+    background-color: #F1F3EB;
+    border: 1px solid #D5DDCE;
+    padding: 15px;
+    text-align: center;
+    flex: 1;
+    min-width: 150px;
+    border-radius: 8px;
+}
+
+.food h3 {
+    color: #344B3A;
+}
+
+/* Shopping Cart */
+.bill {
+    background-color: #E8EBDD;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 7px;
+}
+
+/* Footer */
+footer {
+    background-color: #344B3A;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 25px;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    section {
+        width: 90%;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .food-container {
+        flex-direction: column;
+    }
+}
